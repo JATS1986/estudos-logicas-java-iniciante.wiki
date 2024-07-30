@@ -1,0 +1,3 @@
+Java, criada pela Sun Microsystems (atualmente Oracle), surgiu no início dos anos 90 com o objetivo de criar uma linguagem de programação que fosse "escreva uma vez, execute em qualquer lugar" (WORA). A ideia era desenvolver aplicações que pudessem rodar em diferentes plataformas sem a necessidade de recompilação.
+
+Inicialmente, Java foi concebida para programar pequenos dispositivos eletrônicos, mas rapidamente se tornou popular para o desenvolvimento de aplicações web, desktop e enterprise. A plataforma Java, composta pela linguagem, pela máquina virtual Java (JVM) e por um conjunto de bibliotecas, oferece um ambiente robusto e seguro para o desenvolvimento de software.
