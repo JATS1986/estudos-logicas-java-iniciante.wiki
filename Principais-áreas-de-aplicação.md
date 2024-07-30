@@ -1,0 +1,5 @@
+* Desenvolvimento web: Java é amplamente utilizada para criar aplicações web robustas e escaláveis, tanto na parte do servidor (com frameworks como Spring e Jakarta EE) quanto na parte do cliente (com tecnologias como JavaFX).
+* Desenvolvimento empresarial: Java é a linguagem de escolha para muitas empresas ao redor do mundo para construir sistemas de grande porte, como sistemas de gestão empresarial (ERP), sistemas de gerenciamento de relacionamento com o cliente (CRM) e sistemas bancários.
+* Aplicações móveis: Embora o Android utilize principalmente a linguagem Kotlin, Java ainda é uma opção válida para o desenvolvimento de aplicativos Android.
+* Big data: Frameworks como Apache Spark e Hadoop, que são amplamente utilizados para processar grandes volumes de dados, são construídos em Java.
+* Jogos: Java é utilizada para criar jogos, tanto simples quanto complexos, com o auxílio de engines de jogos como LibGDX.
