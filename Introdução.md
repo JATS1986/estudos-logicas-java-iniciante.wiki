@@ -1,0 +1,1 @@
+Java é uma linguagem de programação orientada a objetos, conhecida por sua sintaxe clara e concisa. Sua sintaxe se inspira em C++, mas remove alguns de seus recursos mais complexos, tornando-a mais fácil de aprender e utilizar.
