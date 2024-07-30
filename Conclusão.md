@@ -1,0 +1,1 @@
+Java é uma linguagem de programação madura e robusta, com uma vasta comunidade de desenvolvedores e uma ampla gama de ferramentas e frameworks. Sua versatilidade e portabilidade a tornaram uma das linguagens mais populares do mundo. Com os avanços contínuos da plataforma, Java continuará sendo uma escolha relevante para o desenvolvimento de software nos próximos anos.
