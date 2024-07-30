@@ -1,0 +1,4 @@
+1. Java 17 e além: Novas versões da linguagem estão sendo lançadas regularmente, trazendo novos recursos e melhorias de desempenho.
+2. Microsserviços: Java é uma excelente opção para construir aplicações baseadas em microsserviços, que são pequenas unidades de software independentes.
+3. Inteligência artificial e machine learning: Frameworks como Deeplearning4j e TensorFlow permitem o desenvolvimento de aplicações de inteligência artificial e machine learning em Java.
+4. Cloud computing: Java se integra perfeitamente com as principais plataformas de cloud computing, como Amazon Web Services, Google Cloud Platform e Microsoft Azure.
